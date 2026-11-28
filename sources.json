@@ -1,0 +1,712 @@
+{
+ "note": "Seed list only. The briefing agent must also search the open web and prefer primary sources; it is never limited to this list.",
+ "sources": [
+  {
+   "name": "AI Now Institute",
+   "url": "https://ainowinstitute.org/",
+   "category": "policy",
+   "group": "Civil Rights, Civil Liberties, and the Public Interest",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Center for Democracy & Technology (CDT)",
+   "url": "https://cdt.org/",
+   "category": "policy",
+   "group": "Civil Rights, Civil Liberties, and the Public Interest",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Data & Society",
+   "url": "https://datasociety.net/",
+   "category": "policy",
+   "group": "Civil Rights, Civil Liberties, and the Public Interest",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Electronic Frontier Foundation (EFF)",
+   "url": "https://www.eff.org/",
+   "category": "policy",
+   "group": "Civil Rights, Civil Liberties, and the Public Interest",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Electronic Privacy Information Center (EPIC)",
+   "url": "https://epic.org/",
+   "category": "policy",
+   "group": "Civil Rights, Civil Liberties, and the Public Interest",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Ada Lovelace Institute",
+   "url": "https://www.adalovelaceinstitute.org/",
+   "category": "policy",
+   "group": "Civil Rights, Civil Liberties, and the Public Interest",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Center for AI Safety (CAIS)",
+   "url": "https://safe.ai",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Future of Life Institute (FLI)",
+   "url": "https://futureoflife.org/",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Centre for the Governance of AI (GovAI)",
+   "url": "https://www.governance.ai/",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Encode",
+   "url": "https://encodeai.org/",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Americans for Responsible Innovation (ARI)",
+   "url": "https://ari.us/",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Secure AI Project",
+   "url": "https://secureaiproject.org",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Institute for Law & AI (LawAI)",
+   "url": "https://law-ai.org/",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "METR",
+   "url": "https://metr.org/",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "AI Policy Institute (AIPI)",
+   "url": "https://theaipi.org/",
+   "category": "policy",
+   "group": "AI Safety and Catastrophic Risk",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Center for Security and Emerging Technology (CSET), Georgetown",
+   "url": "https://cset.georgetown.edu/",
+   "category": "policy",
+   "group": "National Security and Geopolitics",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "CSIS Wadhwani AI Center",
+   "url": "https://www.csis.org/programs/wadhwani-ai-center",
+   "category": "policy",
+   "group": "National Security and Geopolitics",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "CNAS Technology and National Security Program",
+   "url": "https://www.cnas.org/research/technology-and-national-security",
+   "category": "policy",
+   "group": "National Security and Geopolitics",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "RAND Center on AI, Security, and Technology",
+   "url": "https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html",
+   "category": "policy",
+   "group": "National Security and Geopolitics",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Federation of American Scientists (FAS)",
+   "url": "https://fas.org/",
+   "category": "policy",
+   "group": "National Security and Geopolitics",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Institute for Progress (IFP)",
+   "url": "https://ifp.org/",
+   "category": "policy",
+   "group": "Innovation and Market-Oriented",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Abundance Institute",
+   "url": "https://abundance.institute/",
+   "category": "policy",
+   "group": "Innovation and Market-Oriented",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "R Street Institute",
+   "url": "https://www.rstreet.org/home/our-issues/technology-and-innovation/",
+   "category": "policy",
+   "group": "Innovation and Market-Oriented",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Foundation for American Innovation (FAI)",
+   "url": "https://www.thefai.org/",
+   "category": "policy",
+   "group": "Innovation and Market-Oriented",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "American Enterprise Institute (AEI)",
+   "url": "https://www.aei.org/policy-areas/technology-and-innovation/",
+   "category": "policy",
+   "group": "Innovation and Market-Oriented",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Brookings Center for Technology Innovation",
+   "url": "https://www.brookings.edu/centers/center-for-technology-innovation/",
+   "category": "policy",
+   "group": "Centrist and Multistakeholder",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Partnership on AI (PAI)",
+   "url": "https://partnershiponai.org/",
+   "category": "policy",
+   "group": "Centrist and Multistakeholder",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Vanderbilt Policy Accelerator for Political Economy and Regulation",
+   "url": "https://www.vanderbilt.edu/vanderbilt-policy-accelerator/",
+   "category": "research",
+   "group": "At Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Vanderbilt AI Law Lab (VAILL)",
+   "url": "https://law.vanderbilt.edu/vanderbilt-ai-law-lab/",
+   "category": "research",
+   "group": "At Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Data Science Institute",
+   "url": "https://www.vanderbilt.edu/datascience/",
+   "category": "research",
+   "group": "At Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Generative AI at Vanderbilt",
+   "url": "https://www.vanderbilt.edu/generative-ai/",
+   "category": "research",
+   "group": "At Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Vanderbilt Institute of National Security",
+   "url": "https://www.vanderbilt.edu/national-security/",
+   "category": "research",
+   "group": "At Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Stanford Institute for Human-Centered AI (HAI)",
+   "url": "https://hai.stanford.edu/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Berkman Klein Center for Internet & Society, Harvard",
+   "url": "https://cyber.harvard.edu/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Center for Information Technology Policy (CITP), Princeton",
+   "url": "https://citp.princeton.edu/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Center for Human-Compatible AI (CHAI), UC Berkeley",
+   "url": "https://humancompatible.ai/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "AI Security Initiative, UC Berkeley Center for Long-Term Cybersecurity",
+   "url": "https://cltc.berkeley.edu/program/ai-security-initiative/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Oxford Internet Institute",
+   "url": "https://www.oii.ox.ac.uk/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Oxford Martin AI Governance Initiative",
+   "url": "https://aigi.ox.ac.uk/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Stanford RegLab",
+   "url": "https://reglab.stanford.edu/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Information Society Project, Yale Law School",
+   "url": "https://law.yale.edu/isp",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Institute for Technology Law & Policy, Georgetown Law",
+   "url": "https://www.law.georgetown.edu/tech-institute/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Knight First Amendment Institute, Columbia University",
+   "url": "https://knightcolumbia.org/",
+   "category": "research",
+   "group": "Beyond Vanderbilt",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Axios AI+",
+   "url": "https://www.axios.com/newsletters/axios-ai-plus",
+   "category": "news",
+   "group": "Daily",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "The Neuron",
+   "url": "https://www.theneuron.ai/subscribe/",
+   "category": "news",
+   "group": "Daily",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "TechCrunch AI",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "category": "news",
+   "group": "Daily",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Tech Policy Press",
+   "url": "https://www.techpolicy.press/newsletter",
+   "category": "news",
+   "group": "Daily",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Just Security",
+   "url": "https://www.justsecurity.org/category/emerging-technologies/artificial-intelligence/",
+   "category": "news",
+   "group": "Daily",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Lawfare",
+   "url": "https://www.lawfaremedia.org/subscribe",
+   "category": "news",
+   "group": "Daily",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Import AI",
+   "url": "https://importai.substack.com",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Transformer",
+   "url": "https://www.transformernews.ai",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "The Batch",
+   "url": "https://www.deeplearning.ai/the-batch/",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "AI Safety Newsletter",
+   "url": "https://newsletter.safe.ai",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Don\u2019t Worry About the Vase",
+   "url": "https://thezvi.substack.com",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "One Useful Thing",
+   "url": "https://www.oneusefulthing.org",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "AI as Normal Technology",
+   "url": "https://www.normaltech.ai",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Hyperdimensional",
+   "url": "https://www.hyperdimensional.co",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "ChinAI",
+   "url": "https://chinai.substack.com",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Rest of World",
+   "url": "https://restofworld.org/newsletters/global/",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "The Algorithm, MIT Technology Review",
+   "url": "https://www.technologyreview.com/newsletter-preferences/",
+   "category": "news",
+   "group": "Weekly or Periodic Newsletters",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "The AI Daily Brief",
+   "url": "https://aidailybrief.ai",
+   "category": "news",
+   "group": "Podcasts",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Machine Gods",
+   "url": "https://www.npr.org/podcasts/g-s1-143588/machine-gods",
+   "category": "news",
+   "group": "Podcasts",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Scaling Laws",
+   "url": "https://www.lawfaremedia.org/podcasts-multimedia/podcast/scaling-laws",
+   "category": "news",
+   "group": "Podcasts",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "80,000 Hours Podcast",
+   "url": "https://80000hours.org/podcast/",
+   "category": "news",
+   "group": "Podcasts",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Dwarkesh Podcast",
+   "url": "https://www.dwarkesh.com",
+   "category": "news",
+   "group": "Podcasts",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "The Cognitive Revolution",
+   "url": "https://www.cognitiverevolution.ai",
+   "category": "news",
+   "group": "Podcasts",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Stanford AI Index",
+   "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+   "category": "research",
+   "group": "Data and Reference",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "Epoch AI",
+   "url": "https://epoch.ai",
+   "category": "research",
+   "group": "Data and Reference",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "AI Incident Database",
+   "url": "https://incidentdatabase.ai",
+   "category": "research",
+   "group": "Data and Reference",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "MIT AI Risk Repository",
+   "url": "https://airisk.mit.edu",
+   "category": "research",
+   "group": "Data and Reference",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "International AI Safety Report",
+   "url": "https://internationalaisafetyreport.org",
+   "category": "research",
+   "group": "Data and Reference",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "OECD.AI Policy Observatory",
+   "url": "https://oecd.ai/en/",
+   "category": "research",
+   "group": "Data and Reference",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "National Institute of Standards and Technology (NIST)",
+   "url": "https://www.nist.gov/super-intelligence",
+   "category": "research",
+   "group": "Data and Reference",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "BlueDot Impact",
+   "url": "https://bluedot.org/courses",
+   "category": "business",
+   "group": "Learning and Careers",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "80,000 Hours AI Career Resources",
+   "url": "https://80000hours.org/ai/",
+   "category": "business",
+   "group": "Learning and Careers",
+   "origin": "rubenstein-ai-policy-field-guide"
+  },
+  {
+   "name": "arXiv cs.AI",
+   "url": "https://arxiv.org/list/cs.AI/recent",
+   "category": "research",
+   "group": "Primary research",
+   "origin": "added"
+  },
+  {
+   "name": "arXiv cs.LG",
+   "url": "https://arxiv.org/list/cs.LG/recent",
+   "category": "research",
+   "group": "Primary research",
+   "origin": "added"
+  },
+  {
+   "name": "arXiv cs.CL",
+   "url": "https://arxiv.org/list/cs.CL/recent",
+   "category": "research",
+   "group": "Primary research",
+   "origin": "added"
+  },
+  {
+   "name": "MIT CSAIL News",
+   "url": "https://www.csail.mit.edu/news",
+   "category": "research",
+   "group": "University labs",
+   "origin": "added"
+  },
+  {
+   "name": "Berkeley AI Research Blog",
+   "url": "https://bair.berkeley.edu/blog/",
+   "category": "research",
+   "group": "University labs",
+   "origin": "added"
+  },
+  {
+   "name": "CMU Machine Learning Blog",
+   "url": "https://blog.ml.cmu.edu/",
+   "category": "research",
+   "group": "University labs",
+   "origin": "added"
+  },
+  {
+   "name": "Anthropic Research",
+   "url": "https://www.anthropic.com/research",
+   "category": "research",
+   "group": "Frontier labs",
+   "origin": "added"
+  },
+  {
+   "name": "OpenAI News",
+   "url": "https://openai.com/news/",
+   "category": "news",
+   "group": "Frontier labs",
+   "origin": "added"
+  },
+  {
+   "name": "Google DeepMind Blog",
+   "url": "https://deepmind.google/discover/blog/",
+   "category": "research",
+   "group": "Frontier labs",
+   "origin": "added"
+  },
+  {
+   "name": "Meta AI Blog",
+   "url": "https://ai.meta.com/blog/",
+   "category": "research",
+   "group": "Frontier labs",
+   "origin": "added"
+  },
+  {
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers",
+   "category": "research",
+   "group": "Primary research",
+   "origin": "added"
+  },
+  {
+   "name": "Federal Register (AI)",
+   "url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=artificial+intelligence",
+   "category": "policy",
+   "group": "Government primary",
+   "origin": "added"
+  },
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/",
+   "category": "policy",
+   "group": "Government primary",
+   "origin": "added"
+  },
+  {
+   "name": "EU AI Office",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+   "category": "policy",
+   "group": "Government primary",
+   "origin": "added"
+  },
+  {
+   "name": "UK AI Security Institute",
+   "url": "https://www.aisi.gov.uk/",
+   "category": "policy",
+   "group": "Government primary",
+   "origin": "added"
+  },
+  {
+   "name": "US CAISI (NIST)",
+   "url": "https://www.nist.gov/caisi",
+   "category": "policy",
+   "group": "Government primary",
+   "origin": "added"
+  },
+  {
+   "name": "SEC EDGAR",
+   "url": "https://www.sec.gov/edgar/search/",
+   "category": "business",
+   "group": "Filings",
+   "origin": "added"
+  },
+  {
+   "name": "Crunchbase News",
+   "url": "https://news.crunchbase.com/",
+   "category": "business",
+   "group": "Startups & funding",
+   "origin": "added"
+  },
+  {
+   "name": "Y Combinator Launches",
+   "url": "https://www.ycombinator.com/launches",
+   "category": "business",
+   "group": "Startups & funding",
+   "origin": "added"
+  },
+  {
+   "name": "The Information",
+   "url": "https://www.theinformation.com/",
+   "category": "business",
+   "group": "Business press",
+   "origin": "added"
+  },
+  {
+   "name": "Stratechery",
+   "url": "https://stratechery.com/",
+   "category": "business",
+   "group": "Business press",
+   "origin": "added"
+  },
+  {
+   "name": "Reuters Technology",
+   "url": "https://www.reuters.com/technology/",
+   "category": "news",
+   "group": "Wire services",
+   "origin": "added"
+  },
+  {
+   "name": "Ars Technica AI",
+   "url": "https://arstechnica.com/ai/",
+   "category": "news",
+   "group": "Tech press",
+   "origin": "added"
+  },
+  {
+   "name": "Wired AI",
+   "url": "https://www.wired.com/tag/artificial-intelligence/",
+   "category": "news",
+   "group": "Tech press",
+   "origin": "added"
+  },
+  {
+   "name": "Stanford AI Index (jobs)",
+   "url": "https://hai.stanford.edu/ai-index",
+   "category": "business",
+   "group": "Careers & labor",
+   "origin": "added"
+  },
+  {
+   "name": "Lightcast / labor-market reports",
+   "url": "https://lightcast.io/resources/research",
+   "category": "business",
+   "group": "Careers & labor",
+   "origin": "added"
+  }
+ ]
+}
