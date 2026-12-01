@@ -14,7 +14,7 @@ This skill may be triggered several times a morning as a retry (the machine may 
 - If `briefings/DATE/.running` exists and is less than 75 minutes old (check its mtime), another run is working: reply "Another run in progress" and stop.
 - Otherwise `touch briefings/DATE/.running` (create the folder first). If `briefings/DATE/daily.md` and `items.json` already exist from an earlier partial run, skip to step 5 (verify, build, email) instead of re-researching.
 - If a web search or the network fails, wait a minute and retry a few times; if it still fails, stop with a short message (a later retry will pick it up) and remove `.running`.
-- After a successful email (step 6), `touch briefings/DATE/.emailed` and remove `.running`. If email is skipped because `email_to.txt` is missing, still remove `.running`.
+- Step 6 creates `.emailed` itself (before sending); after it finishes, remove `.running`.
 
 ## 1. Gather candidates (wide, primary-first)
 
@@ -76,4 +76,8 @@ Write `briefings/DATE/items.json`: a list of every item used in any briefing:
 
 ## 6. Email it
 
-`build_site.py` also writes `briefings/DATE/email.html` (the daily briefing, inline-styled). After the site builds, send it with the Gmail connector's `send_message` tool: `to` = the address(es) in `email_to.txt` (one per line; skip this step silently if the file or the Gmail tool is missing), `subject` = "AI Daily Briefing: " plus the date (e.g. "Friday, November 27"), `htmlBody` = the full contents of `email.html`, `includeSignature` false. Send exactly one email per run; never send to anyone not in `email_to.txt`. If sending fails, say so in your summary; don't retry more than once.
+`build_site.py` also writes `briefings/DATE/email.html` (the daily briefing, inline-styled). To send it, follow this exact order so a briefing is never emailed twice, even if several runs overlap:
+
+1. **Claim the send first.** Run: `cd /Users/charlieprice/ai-briefing && (set -o noclobber; echo "$(date -u +%FT%TZ)" > briefings/DATE/.emailed) 2>/dev/null && echo CLAIMED || echo ALREADY`. If it prints `ALREADY`, someone else already sent (or is sending) it: **do not send**; just report "Already emailed" and stop. Never delete `.emailed` to get around this.
+2. Only if `CLAIMED`: send with the Gmail connector's `send_message` tool: `to` = the address(es) in `email_to.txt` (one per line; if the file or Gmail tool is missing, `rm briefings/DATE/.emailed` and skip silently), `subject` = "AI Daily Briefing: " plus the date (e.g. "Friday, November 27"), `htmlBody` = the full contents of `email.html`, `includeSignature` false. Send exactly one email, only to addresses in `email_to.txt`.
+3. If `send_message` returns an error (not success), `rm briefings/DATE/.emailed` so a later run can retry, and say so in your summary. If it succeeds, leave `.emailed` in place and remove `.running`.
